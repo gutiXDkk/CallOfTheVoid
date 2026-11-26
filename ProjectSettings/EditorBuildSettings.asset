@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu.unity
     guid: 1ed2677c4bf86b84d989afd2f87f030d
   - enabled: 1
-    path: Assets/Scenes/Intro text 1.unity
+    path: Assets/Scenes/Level 1 Blockout.unity
     guid: 8230ef749dc9dc5498ada71311979a44
   - enabled: 1
     path: Assets/Scenes/Intro text 2.unity
@@ -39,7 +39,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Intro text 10.unity
     guid: d48657d88c6667a46818975ef148baec
   - enabled: 1
-    path: Assets/Scenes/Level 1 Blockout.unity
+    path: Assets/Scenes/Real Level 1.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/Level 2 Blockout.unity
